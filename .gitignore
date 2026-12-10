@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.py[cod]
+.env
+.vscode/
+
+# Database Backups
+*.sql
+
+# Python Cache
+.pytest_cache/
+# Temporary Backup Files
+*_backup.*
+*.backup

@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Help Center | TeamFlow</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/help_center.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dark-mode.css') }}">
+</head>
+
+<body>
+
+    <div class="help-center-page">
+
+        <!-- TOP NAVBAR -->
+        <header class="top-navbar">
+
+            <div class="brand-section">
+                <div class="brand-icon">
+                    <i class="bi bi-grid-1x2-fill"></i>
+                </div>
+
+                <div>
+                    <h5>TeamFlow</h5>
+                    <span>Work Management System</span>
+                </div>
+            </div>
+
+            <a href="/dashboard-page" class="back-dashboard">
+                <i class="bi bi-arrow-left"></i>
+                <span>Back to Dashboard</span>
+            </a>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- PAGE HEADER -->
+            <section class="page-header">
+
+                <div>
+                    <div class="page-breadcrumb">
+                        <a href="/dashboard-page">Dashboard</a>
+                        <i class="bi bi-chevron-right"></i>
+                        <span>Help Center</span>
+                    </div>
+
+                    <h1>Help Center</h1>
+
+                    <p>Find help, learn how to use TeamFlow, and get support when you need it.</p>
+                </div>
+
+
+
+            </section>
+
+
+            <!-- HELP OPTIONS -->
+            <section class="help-options">
+
+                <!-- USER GUIDE -->
+                <div class="help-card">
+
+                    <div class="help-card-icon guide-icon">
+                        <i class="bi bi-book-half"></i>
+                    </div>
+
+                    <h5>User Guide</h5>
+
+                    <p>Learn how to navigate TeamFlow and use its features step by step.</p>
+
+                    <a href="#userGuide" class="help-card-link">
+                        View User Guide
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- FAQS -->
+                <div class="help-card">
+
+                    <div class="help-card-icon faq-icon">
+                        <i class="bi bi-question-circle"></i>
+                    </div>
+
+                    <h5>Frequently Asked Questions</h5>
+
+                    <p>Find answers to common questions about tasks, projects, teams, and more.</p>
+
+                    <a href="#faqs" class="help-card-link">
+                        Browse FAQs
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- CONTACT ADMIN -->
+                <div class="help-card">
+
+                    <div class="help-card-icon contact-icon">
+                        <i class="bi bi-person-lines-fill"></i>
+                    </div>
+
+                    <h5>Contact Administrator</h5>
+
+                    <p>Need access or account assistance? Get in touch with your administrator.</p>
+
+                    <a href="#contactAdmin" class="help-card-link">
+                        Contact Admin
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- REPORT PROBLEM -->
+                <div class="help-card">
+
+                    <div class="help-card-icon report-icon">
+                        <i class="bi bi-bug"></i>
+                    </div>
+
+                    <h5>Report a Problem</h5>
+
+                    <p>Facing an issue? Submit a problem report to help us improve TeamFlow.</p>
+
+                    <a href="#reportProblem" class="help-card-link">
+                        Report Issue
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+                <a href="#myProblemReports" class="help-card-link">
+                    Track My Reports
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </section>
+
+
+            <!-- USER GUIDE SECTION -->
+            <section class="help-content-card" id="userGuide">
+
+                <div class="section-heading">
+
+                    <div class="section-icon">
+                        <i class="bi bi-book"></i>
+                    </div>
+
+                    <div>
+                        <h4>User Guide</h4>
+                        <p>Basic steps to get started with TeamFlow.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="guide-grid">
+
+                    <div class="guide-item">
+                        <span>01</span>
+                        <div>
+                            <h6>Dashboard</h6>
+                            <p>View your workspace overview, project statistics, tasks, and recent activities.</p>
+                        </div>
+                    </div>
+
+                    <div class="guide-item">
+                        <span>02</span>
+                        <div>
+                            <h6>Projects</h6>
+                            <p>View available projects and check project details and team members.</p>
+                        </div>
+                    </div>
+
+                    <div class="guide-item">
+                        <span>03</span>
+                        <div>
+                            <h6>My Tasks</h6>
+                            <p>View assigned tasks, update task status, and add comments.</p>
+                        </div>
+                    </div>
+
+                    <div class="guide-item">
+                        <span>04</span>
+                        <div>
+                            <h6>Teams</h6>
+                            <p>View your teams and check team members according to your access permissions.</p>
+                        </div>
+                    </div>
+
+                    <div class="guide-item">
+                        <span>05</span>
+                        <div>
+                            <h6>Notifications</h6>
+                            <p>Check important workspace updates and mark notifications as read.</p>
+                        </div>
+                    </div>
+
+                    <div class="guide-item">
+                        <span>06</span>
+                        <div>
+                            <h6>Profile and Settings</h6>
+                            <p>Use available account options and switch between Light Mode and Dark Mode.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FAQ SECTION -->
+            <section class="help-content-card" id="faqs">
+
+                <div class="section-heading">
+
+                    <div class="section-icon">
+                        <i class="bi bi-question-circle"></i>
+                    </div>
+
+                    <div>
+                        <h4>Frequently Asked Questions</h4>
+                        <p>Quick answers to common questions.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="accordion help-accordion" id="helpFaqAccordion">
+
+                    <div class="accordion-item">
+
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqOne">
+                                How can I view my assigned tasks?
+                            </button>
+                        </h2>
+
+                        <div id="faqOne" class="accordion-collapse collapse show"
+                             data-bs-parent="#helpFaqAccordion">
+                            <div class="accordion-body">
+                                Open the My Tasks page from the dashboard to view your assigned tasks and their current status.
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="accordion-item">
+
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqTwo">
+                                How can I update a task status?
+                            </button>
+                        </h2>
+
+                        <div id="faqTwo" class="accordion-collapse collapse"
+                             data-bs-parent="#helpFaqAccordion">
+                            <div class="accordion-body">
+                                Open a task from My Tasks and use the available status option to update its progress.
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="accordion-item">
+
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqThree">
+                                Why can't I see a particular project or team?
+                            </button>
+                        </h2>
+
+                        <div id="faqThree" class="accordion-collapse collapse"
+                             data-bs-parent="#helpFaqAccordion">
+                            <div class="accordion-body">
+                                TeamFlow uses role-based access permissions. You can only view projects and teams permitted for your account.
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="accordion-item">
+
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqFour">
+                                How can I switch to Dark Mode?
+                            </button>
+                        </h2>
+
+                        <div id="faqFour" class="accordion-collapse collapse"
+                             data-bs-parent="#helpFaqAccordion">
+                            <div class="accordion-body">
+                                Use the theme toggle button available on the page to switch between Light Mode and Dark Mode.
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="accordion-item">
+
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqFive">
+                                What should I do if I face a technical issue?
+                            </button>
+                        </h2>
+
+                        <div id="faqFive" class="accordion-collapse collapse"
+                             data-bs-parent="#helpFaqAccordion">
+                            <div class="accordion-body">
+                                Use the Report a Problem section below to describe the issue and submit it to the administrator.
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CONTACT ADMIN SECTION -->
+            <section class="help-content-card" id="contactAdmin">
+
+                <div class="section-heading">
+
+                    <div class="section-icon">
+                        <i class="bi bi-person-lines-fill"></i>
+                    </div>
+
+                    <div>
+                        <h4>Contact Administrator</h4>
+                        <p>For account access, permissions, or general assistance.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-info">
+
+                    <div class="contact-info-icon">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+
+                    <div>
+                        <h6>Administrator Support</h6>
+                        <p>Please contact your TeamFlow administrator through your organization's approved communication channel.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- REPORT PROBLEM SECTION -->
+            <section class="help-content-card" id="reportProblem">
+
+                <div class="section-heading">
+
+                    <div class="section-icon">
+                        <i class="bi bi-bug"></i>
+                    </div>
+
+                    <div>
+                        <h4>Report a Problem</h4>
+                        <p>Describe the issue you are facing in TeamFlow.</p>
+                    </div>
+
+                </div>
+
+
+                <form id="problemReportForm">
+
+                    <div class="report-form-grid">
+
+                        <div class="form-group">
+                            <label for="problemTitle">Problem Title</label>
+                            <input type="text" id="problemTitle"
+                                   class="form-control"
+                                   placeholder="Enter a short title"
+                                   required maxlength="120">
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="problemCategory">Category</label>
+
+                            <select id="problemCategory" class="form-select" required>
+                                <option value="">Select category</option>
+                                <option value="Login / Account">Login / Account</option>
+                                <option value="Projects">Projects</option>
+                                <option value="Tasks">Tasks</option>
+                                <option value="Teams">Teams</option>
+                                <option value="Notifications">Notifications</option>
+                                <option value="Other">Other</option>
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group full-width">
+                            <label for="problemDescription">Description</label>
+
+                            <textarea id="problemDescription"
+                                      class="form-control"
+                                      rows="5"
+                                      placeholder="Explain what happened and what you expected..."
+                                      required maxlength="2000"></textarea>
+                        </div>
+
+                    </div>
+
+
+                    <button type="submit" class="submit-report-btn">
+                        <i class="bi bi-send"></i>
+                        Submit Report
+                    </button>
+
+                    <div id="reportMessage" class="report-message" role="status"></div>
+
+                </form>
+
+            </section>
+
+
+
+            <!-- MY PROBLEM REPORTS SECTION -->
+            <section class="help-content-card" id="myProblemReports">
+
+                <div class="section-heading">
+
+                    <div class="section-icon">
+                        <i class="bi bi-clipboard-check"></i>
+                    </div>
+
+                    <div>
+                        <h4>My Problem Reports</h4>
+                        <p>Track your submitted issues and administrator responses.</p>
+                    </div>
+
+                </div>
+
+                <div class="my-reports-toolbar">
+                    <span id="myReportsCount">Loading your reports...</span>
+
+                    <button type="button" id="refreshMyReports" class="refresh-reports-btn">
+                        <i class="bi bi-arrow-clockwise"></i>
+                        Refresh
+                    </button>
+                </div>
+
+                <div id="myReportsMessage" role="status"></div>
+
+                <div id="myReportsList">
+
+                    <div class="my-reports-loading">
+                        <div class="spinner-border text-primary" role="status"></div>
+                        <p>Loading your reports...</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="page-footer">
+
+                <span>&copy; 2026 TeamFlow. All rights reserved.</span>
+
+                <span>
+                    <i class="bi bi-shield-check"></i>
+                    Help and Support
+                </span>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="{{ url_for('static', filename='js/help_center.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/dark-mode.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,474 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f7f7fb;
+    font-family: 'Inter', sans-serif;
+    color: #252536;
+}
+
+.employees-page {
+    padding: 30px;
+    max-width: 1600px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.page-header h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.page-header p {
+    color: #858598;
+    font-size: 13px;
+    margin: 0;
+}
+
+.btn-primary {
+    background: #6558d3;
+    border-color: #6558d3;
+}
+
+.btn-primary:hover {
+    background: #5144bd;
+    border-color: #5144bd;
+}
+
+/* SUMMARY CARDS */
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: #fff;
+    border: 1px solid #ededf3;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 8px rgba(30, 30, 60, 0.025);
+}
+
+.summary-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    background: #f0efff;
+    color: #6558d3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.summary-card span {
+    display: block;
+    color: #858598;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.summary-card h3 {
+    font-size: 23px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* FILTER SECTION */
+
+.filter-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.search-box {
+    position: relative;
+    flex: 1;
+    max-width: 450px;
+}
+
+.search-box i {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9999aa;
+}
+
+.search-box input {
+    width: 100%;
+    height: 42px;
+    padding: 0 14px 0 38px;
+    border: 1px solid #e7e7ef;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13px;
+}
+
+.filter-section select {
+    height: 42px;
+    min-width: 145px;
+    border: 1px solid #e7e7ef;
+    border-radius: 8px;
+    padding: 0 12px;
+    background: #fff;
+    color: #454557;
+    font-size: 13px;
+    outline: none;
+}
+
+/* TABLE */
+
+.table-section {
+    background: #fff;
+    border: 1px solid #ededf3;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(30, 30, 60, 0.025);
+}
+
+.table {
+    margin: 0;
+    min-width: 850px;
+}
+
+.table thead th {
+    color: #858598;
+    background: #fafafe;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 14px 12px;
+    border-bottom: 1px solid #ededf3;
+}
+
+.table tbody td {
+    padding: 15px 12px;
+    font-size: 12px;
+    color: #555568;
+    border-bottom: 1px solid #f0f0f5;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.user-name {
+    color: #29293b;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.user-avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #eeecff;
+    color: #6558d3;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    margin-right: 9px;
+}
+
+.role-badge,
+.status-badge {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.role-badge {
+    background: #f0efff;
+    color: #6558d3;
+}
+
+.status-active {
+    background: #e9f8ef;
+    color: #21864a;
+}
+
+.status-inactive {
+    background: #fff0f0;
+    color: #d34b4b;
+}
+
+/* ACTION BUTTONS */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.action-btn {
+    border: 1px solid #e7e7ef;
+    background: #fff;
+    color: #626276;
+    border-radius: 6px;
+    padding: 6px 9px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.action-btn:hover {
+    background: #f5f4ff;
+    color: #6558d3;
+    border-color: #d9d5ff;
+}
+
+.action-btn.danger:hover {
+    background: #fff0f0;
+    color: #d34b4b;
+    border-color: #ffdada;
+}
+
+/* MESSAGE */
+
+.message-box {
+    display: none;
+    padding: 11px 14px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.message-box.success {
+    display: block;
+    background: #e9f8ef;
+    color: #21864a;
+}
+
+.message-box.error {
+    display: block;
+    background: #fff0f0;
+    color: #d34b4b;
+}
+
+/* MODALS */
+
+.modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #f0f0f5;
+    padding: 18px 22px;
+}
+
+.modal-title {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.modal-body {
+    padding: 22px;
+}
+
+.form-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #555568;
+}
+
+.form-control,
+.form-select {
+    font-size: 13px;
+    min-height: 40px;
+    border-color: #e7e7ef;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #8c82e8;
+    box-shadow: 0 0 0 3px rgba(101, 88, 211, 0.1);
+}
+
+
+
+
+/* EMPLOYEES HEADER ACTIONS */
+
+.employees-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.back-dashboard-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 13px;
+    border: 1px solid #e7e7ef;
+    border-radius: 7px;
+    color: #555568;
+    background: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.back-dashboard-btn:hover {
+    background: #f5f4fc;
+    color: #6558d3;
+    border-color: #d8d3fa;
+}
+
+.current-date-display {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 12px;
+    color: #555568;
+    background: #f8f8fc;
+    border: 1px solid #e7e7ef;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+    .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .employees-page {
+        padding: 18px 12px;
+    }
+
+    .page-header {
+        align-items: flex-start;
+    }
+
+    .employees-header-actions {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 8px;
+    }
+
+   .back-dashboard-btn,
+   .current-date-display {
+    padding: 8px 10px;
+    font-size: 12px;
+    }
+
+    .page-header h2 {
+        font-size: 21px;
+    }
+
+    .summary-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .summary-card {
+        padding: 13px;
+        gap: 9px;
+    }
+
+    .summary-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    .summary-card h3 {
+        font-size: 19px;
+    }
+
+    .filter-section {
+        flex-wrap: wrap;
+    }
+
+    .search-box {
+        max-width: 100%;
+        flex-basis: 100%;
+    }
+
+    .filter-section select {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .table-section {
+        padding: 10px;
+    }
+}
+
+/* Back to Dashboard - Dark Button */
+.back-dashboard-btn {
+    background: #252a3a;
+    color: #ffffff;
+    border-color: #252a3a;
+}
+
+.back-dashboard-btn:hover,
+.back-dashboard-btn:focus {
+    background: #30364a;
+    color: #ffffff;
+    border-color: #30364a;
+}
+
+/* Back to Dashboard - Match My Tasks */
+.back-dashboard-btn {
+    background: transparent !important;
+    color: var(--text) !important;
+    border-color: var(--border) !important;
+}
+
+.back-dashboard-btn:hover,
+.back-dashboard-btn:focus {
+    background: transparent !important;
+    color: var(--primary) !important;
+    border-color: var(--border) !important;
+}
+
+/* Employees - Back to Dashboard Hover Like My Tasks */
+.back-dashboard-btn:hover {
+    background: transparent !important;
+    color: var(--primary) !important;
+    border-color: var(--border) !important;
+}
+
+.back-dashboard-btn:hover i {
+    color: var(--primary) !important;
+}
+
+.back-dashboard-btn:hover,
+.back-dashboard-btn:hover i {
+    color: #6558d3 !important;
+}

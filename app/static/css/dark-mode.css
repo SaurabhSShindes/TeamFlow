@@ -1,0 +1,979 @@
+
+/* ==========================================
+   TEAMFLOW - GLOBAL DARK MODE
+   Applies consistently across all pages
+   Light Mode remains the default
+========================================== */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+
+    --background: #171923;
+    --white: #222635;
+    --text-dark: #edf0f7;
+    --text-muted: #a0a6b8;
+    --border: #363b4d;
+
+    --bs-body-bg: #171923;
+    --bs-body-color: #edf0f7;
+    --bs-secondary-color: #a0a6b8;
+    --bs-border-color: #363b4d;
+    --bs-tertiary-bg: #292e3e;
+    --bs-emphasis-color: #ffffff;
+}
+
+/* PAGE BACKGROUNDS */
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .app-container,
+html[data-theme="dark"] .main-content,
+html[data-theme="dark"] main {
+    background-color: #171923 !important;
+    color: #edf0f7 !important;
+}
+
+/* COMMON WHITE SURFACES / CARDS / SECTIONS */
+
+html[data-theme="dark"] .card,
+html[data-theme="dark"] [class*="card"],
+html[data-theme="dark"] [class*="panel"],
+html[data-theme="dark"] [class*="section"],
+html[data-theme="dark"] [class*="archive"],
+html[data-theme="dark"] [class*="project"],
+html[data-theme="dark"] [class*="content-box"],
+html[data-theme="dark"] [class*="table-container"],
+html[data-theme="dark"] [class*="table-wrapper"],
+html[data-theme="dark"] .profile-dropdown,
+html[data-theme="dark"] .modal-content,
+html[data-theme="dark"] .dropdown-menu,
+html[data-theme="dark"] .list-group-item {
+    background-color: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #363b4d !important;
+}
+
+/* HEADINGS AND ALL COMMON TEXT */
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] h5,
+html[data-theme="dark"] h6,
+html[data-theme="dark"] p,
+html[data-theme="dark"] label,
+html[data-theme="dark"] th,
+html[data-theme="dark"] td,
+html[data-theme="dark"] small,
+html[data-theme="dark"] strong,
+html[data-theme="dark"] .page-title,
+html[data-theme="dark"] .section-title,
+html[data-theme="dark"] .card-title,
+html[data-theme="dark"] .project-title,
+html[data-theme="dark"] .breadcrumb-text,
+html[data-theme="dark"] .meta-label,
+html[data-theme="dark"] .info-label,
+html[data-theme="dark"] .stat-label {
+    color: #edf0f7 !important;
+}
+
+/* SECONDARY TEXT */
+
+html[data-theme="dark"] .text-muted,
+html[data-theme="dark"] .text-secondary,
+html[data-theme="dark"] .text-body-secondary,
+html[data-theme="dark"] .description,
+html[data-theme="dark"] .subtitle,
+html[data-theme="dark"] .helper-text,
+html[data-theme="dark"] .meta-text,
+html[data-theme="dark"] .breadcrumb-item {
+    color: #a0a6b8 !important;
+}
+
+/* LINKS */
+
+html[data-theme="dark"] a:not(.btn):not(.nav-link) {
+    color: #a99fff;
+}
+
+html[data-theme="dark"] a:not(.btn):not(.nav-link):hover {
+    color: #c7c0ff;
+}
+
+/* SIDEBAR AND NAVIGATION */
+
+html[data-theme="dark"] .sidebar,
+html[data-theme="dark"] .topbar,
+html[data-theme="dark"] .top-navbar,
+html[data-theme="dark"] header {
+    background-color: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .nav-link {
+    color: #b5bbcc;
+}
+
+html[data-theme="dark"] .nav-link:hover,
+html[data-theme="dark"] .nav-link.active {
+    background-color: #383452 !important;
+    color: #c7c0ff !important;
+}
+
+/* FORMS AND SEARCH */
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select,
+html[data-theme="dark"] .form-control,
+html[data-theme="dark"] .form-select {
+    background-color: #292e3e !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder,
+html[data-theme="dark"] .form-control::placeholder {
+    color: #9299ad !important;
+}
+
+html[data-theme="dark"] input:focus,
+html[data-theme="dark"] textarea:focus,
+html[data-theme="dark"] .form-control:focus,
+html[data-theme="dark"] .form-select:focus {
+    background-color: #292e3e !important;
+    color: #ffffff !important;
+    border-color: #8175ed !important;
+    box-shadow: 0 0 0 0.2rem rgba(101, 88, 211, 0.2) !important;
+}
+
+html[data-theme="dark"] select option {
+    background-color: #292e3e;
+    color: #edf0f7;
+}
+
+/* TABLES */
+
+html[data-theme="dark"] .table {
+    --bs-table-bg: #222635;
+    --bs-table-color: #edf0f7;
+    --bs-table-border-color: #363b4d;
+    --bs-table-striped-bg: #292e3e;
+    --bs-table-striped-color: #edf0f7;
+    --bs-table-hover-bg: #30364a;
+    --bs-table-hover-color: #ffffff;
+}
+
+html[data-theme="dark"] .table thead th {
+    background-color: #292e3e !important;
+    color: #edf0f7 !important;
+}
+
+/* MODALS AND DROPDOWNS */
+
+html[data-theme="dark"] .modal-header,
+html[data-theme="dark"] .modal-footer {
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .dropdown-item {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .dropdown-item:hover {
+    background-color: #383452 !important;
+}
+
+/* BOOTSTRAP BACKGROUND / TEXT UTILITIES */
+
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] .bg-light {
+    background-color: #222635 !important;
+}
+
+html[data-theme="dark"] .text-dark,
+html[data-theme="dark"] .text-body {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] hr {
+    border-color: #454b60 !important;
+    opacity: 1;
+}
+
+/* BUTTONS */
+
+html[data-theme="dark"] .btn-light,
+html[data-theme="dark"] .btn-outline-secondary {
+    background-color: #30364a;
+    color: #edf0f7;
+    border-color: #454b60;
+}
+
+html[data-theme="dark"] .btn-light:hover,
+html[data-theme="dark"] .btn-outline-secondary:hover {
+    background-color: #3a4055;
+    color: #ffffff;
+}
+
+/* THEME TOGGLE */
+
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dfe2eb;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #5144bd;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.theme-toggle:hover {
+    background: #efedff;
+    transform: translateY(-1px);
+}
+
+html[data-theme="dark"] .theme-toggle {
+    background: #30364a;
+    color: #f5d77b;
+    border-color: #454b60;
+}
+
+html[data-theme="dark"] .theme-toggle:hover {
+    background: #3a4055;
+}
+
+/* SMOOTH TRANSITION */
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .sidebar,
+html[data-theme="dark"] .topbar,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .modal-content,
+html[data-theme="dark"] .dropdown-menu {
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+
+
+/* ==========================================
+   DARK MODE - PROFILE AND HOVER FIXES
+========================================== */
+
+/* Account / Profile button */
+
+html[data-theme="dark"] .profile-area,
+html[data-theme="dark"] .profile-wrapper,
+html[data-theme="dark"] .profile-details {
+    background-color: transparent !important;
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .profile-area:hover,
+html[data-theme="dark"] .profile-area:focus {
+    background-color: #30364a !important;
+    color: #ffffff !important;
+}
+
+html[data-theme="dark"] .profile-details h6,
+html[data-theme="dark"] .profile-details span,
+html[data-theme="dark"] .profile-arrow {
+    color: #edf0f7 !important;
+}
+
+/* Profile dropdown */
+
+html[data-theme="dark"] .profile-dropdown,
+html[data-theme="dark"] .profile-dropdown-header,
+html[data-theme="dark"] .profile-dropdown-body,
+html[data-theme="dark"] .profile-dropdown-footer,
+html[data-theme="dark"] .profile-info-row {
+    background-color: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .profile-dropdown h6,
+html[data-theme="dark"] .profile-dropdown span,
+html[data-theme="dark"] .profile-info-row i {
+    color: #edf0f7 !important;
+}
+
+/* Need Help section */
+
+html[data-theme="dark"] .sidebar-help {
+    background-color: #292e3e !important;
+    color: #edf0f7 !important;
+    border: 1px solid #363b4d !important;
+}
+
+html[data-theme="dark"] .sidebar-help:hover {
+    background-color: #30364a !important;
+}
+
+html[data-theme="dark"] .sidebar-help h6 {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .sidebar-help p {
+    color: #a0a6b8 !important;
+}
+
+html[data-theme="dark"] .help-icon {
+    background-color: #383452 !important;
+    color: #c7c0ff !important;
+}
+
+/* Keep cards dark during hover */
+
+html[data-theme="dark"] [class*="card"]:hover,
+html[data-theme="dark"] [class*="project"]:hover,
+html[data-theme="dark"] [class*="panel"]:hover,
+html[data-theme="dark"] [class*="section"]:hover {
+    background-color: #292e3e !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+/* Prevent white hover backgrounds on common controls */
+
+html[data-theme="dark"] .icon-button:hover,
+html[data-theme="dark"] .menu-toggle:hover,
+html[data-theme="dark"] .logout-btn:hover {
+    background-color: #30364a !important;
+    color: #edf0f7 !important;
+}
+
+
+
+
+
+/* ==========================================
+   DASHBOARD - DARK MODE FINAL FIXES
+========================================== */
+
+/* Profile dropdown main area */
+
+html[data-theme="dark"] .profile-dropdown {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border: 1px solid #454b60 !important;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.35) !important;
+}
+
+html[data-theme="dark"] .profile-dropdown-header {
+    background: #292e3e !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .profile-dropdown-header h6,
+html[data-theme="dark"] .profile-dropdown-header span,
+html[data-theme="dark"] .profile-dropdown-body,
+html[data-theme="dark"] .profile-info-row span {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .profile-dropdown-header span {
+    background: #383452 !important;
+    color: #c7c0ff !important;
+}
+
+html[data-theme="dark"] .profile-dropdown-body {
+    background: #222635 !important;
+}
+
+html[data-theme="dark"] .profile-info-row {
+    background: #292e3e !important;
+    border-color: #454b60 !important;
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .profile-info-row:hover {
+    background: #353149 !important;
+    border-color: #6558d3 !important;
+}
+
+html[data-theme="dark"] .profile-info-row span {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .profile-dropdown-footer {
+    background: #222635 !important;
+}
+
+/* Recent Activity */
+
+html[data-theme="dark"] .recent-activity,
+html[data-theme="dark"] .recent-activity .content-card {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .activity-item {
+    background: transparent !important;
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .activity-item:hover {
+    background: #30364a !important;
+}
+
+html[data-theme="dark"] .activity-details h6 {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .activity-details p {
+    color: #c0c6d5 !important;
+}
+
+html[data-theme="dark"] .activity-time {
+    color: #a0a6b8 !important;
+}
+
+/* Dashboard cards */
+
+html[data-theme="dark"] .stat-card,
+html[data-theme="dark"] .content-card,
+html[data-theme="dark"] .workspace-card {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .stat-card p,
+html[data-theme="dark"] .stat-card span,
+html[data-theme="dark"] .workspace-stat span {
+    color: #a0a6b8 !important;
+}
+
+/* Dashboard help and navigation */
+
+html[data-theme="dark"] .sidebar-help,
+html[data-theme="dark"] .sidebar-help:hover {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .logout-btn:hover {
+    background: #3b2933 !important;
+    color: #ffaaaa !important;
+}
+
+html[data-theme="dark"] .icon-button,
+html[data-theme="dark"] .menu-toggle {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .icon-button:hover,
+html[data-theme="dark"] .menu-toggle:hover {
+    background: #383452 !important;
+    color: #c7c0ff !important;
+}
+
+/* Dashboard date picker */
+
+html[data-theme="dark"] .date-display,
+html[data-theme="dark"] .calendar-popup,
+html[data-theme="dark"] .calendar-header button,
+html[data-theme="dark"] .calendar-day {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .calendar-day:hover:not(:disabled),
+html[data-theme="dark"] .calendar-header button:hover,
+html[data-theme="dark"] .calendar-footer button:hover {
+    background: #383452 !important;
+    color: #ffffff !important;
+}
+
+
+
+
+/* PROJECT DETAILS - DARK MODE FIX */
+html[data-theme="dark"] .details-section {
+    background: transparent !important;
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .details-section h6 {
+    color: #ffffff !important;
+}
+
+html[data-theme="dark"] .details-grid .detail-item {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .detail-item h6,
+html[data-theme="dark"] .detail-item strong,
+html[data-theme="dark"] .detail-item span,
+html[data-theme="dark"] .detail-item p,
+html[data-theme="dark"] .detail-item label {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .detail-item small {
+    color: #a0a6b8 !important;
+}
+
+
+
+/* =========================================
+   TEAMS - DARK MODE
+========================================= */
+html[data-theme="dark"] .teams-topbar,
+html[data-theme="dark"] .team-summary-card,
+html[data-theme="dark"] .teams-content-card,
+html[data-theme="dark"] .team-card {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .team-detail-item,
+html[data-theme="dark"] .team-leader-section {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .team-card-title h5,
+html[data-theme="dark"] .team-leader-info strong,
+html[data-theme="dark"] .team-members-info strong,
+html[data-theme="dark"] .team-member-info strong,
+html[data-theme="dark"] .team-detail-item strong,
+html[data-theme="dark"] .teams-content-header h4,
+html[data-theme="dark"] .team-summary-card h3 {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .team-card-description,
+html[data-theme="dark"] .team-card-title span,
+html[data-theme="dark"] .team-detail-item span,
+html[data-theme="dark"] .team-member-info span,
+html[data-theme="dark"] .teams-content-header p {
+    color: #aeb5c7 !important;
+}
+
+html[data-theme="dark"] .team-card:hover {
+    background: #292e3e !important;
+    border-color: #6558d3 !important;
+}
+
+/* =========================================
+   EMPLOYEES - DARK MODE
+========================================= */
+html[data-theme="dark"] .employees-page {
+    background: #171923 !important;
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .summary-card,
+html[data-theme="dark"] .table-section {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .table thead th {
+    background: #292e3e !important;
+    color: #aeb5c7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .table tbody td {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .table tbody tr:hover td {
+    background: #30364a !important;
+    color: #ffffff !important;
+}
+
+html[data-theme="dark"] .summary-card span {
+    color: #aeb5c7 !important;
+}
+
+html[data-theme="dark"] .employees-page input,
+html[data-theme="dark"] .employees-page select {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+/* =========================================
+   NOTIFICATIONS - DARK MODE
+========================================= */
+html[data-theme="dark"] .notification-summary,
+html[data-theme="dark"] .notification-card {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .notification-card-header,
+html[data-theme="dark"] .notification-toolbar {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .notification-item,
+html[data-theme="dark"] .notification-item.unread {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #363b4d !important;
+}
+
+html[data-theme="dark"] .notification-item:hover,
+html[data-theme="dark"] .notification-item.unread:hover {
+    background: #30364a !important;
+    color: #ffffff !important;
+}
+
+html[data-theme="dark"] .notification-details h6,
+html[data-theme="dark"] .notification-card-header h5 {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .notification-details p,
+html[data-theme="dark"] .notification-card-header p {
+    color: #c0c6d5 !important;
+}
+
+html[data-theme="dark"] .notification-time,
+html[data-theme="dark"] .notification-summary span {
+    color: #aeb5c7 !important;
+}
+
+html[data-theme="dark"] .notification-summary h3 {
+    color: #ffffff !important;
+}
+
+html[data-theme="dark"] .filter-btn:hover,
+html[data-theme="dark"] .refresh-btn:hover {
+    background: #383452 !important;
+    color: #ffffff !important;
+}
+
+html[data-theme="dark"] .refresh-btn,
+html[data-theme="dark"] .read-btn {
+    background: #292e3e !important;
+    color: #c7c0ff !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .notification-list {
+    background: #222635 !important;
+}
+
+
+
+/* =========================================
+   MY TEAMS - DARK MODE COMPLETE FIX
+========================================= */
+
+/* Team list and cards */
+html[data-theme="dark"] .team-list {
+    background: transparent !important;
+}
+
+html[data-theme="dark"] .team-card,
+html[data-theme="dark"] .team-card:hover {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .team-card:hover {
+    background: #30364a !important;
+    border-color: #6558d3 !important;
+}
+
+html[data-theme="dark"] .team-card-title h5,
+html[data-theme="dark"] .team-leader-info strong,
+html[data-theme="dark"] .team-members-info strong {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .team-card-title span,
+html[data-theme="dark"] .team-card-description,
+html[data-theme="dark"] .team-card-info {
+    color: #aeb5c7 !important;
+}
+
+/* Team details modal */
+html[data-theme="dark"] .modal-content {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border: 1px solid #454b60 !important;
+}
+
+html[data-theme="dark"] .modal-header,
+html[data-theme="dark"] .modal-footer {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .modal-body {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .modal-title,
+html[data-theme="dark"] .modal-header small,
+html[data-theme="dark"] .modal-body h6,
+html[data-theme="dark"] .modal-body p,
+html[data-theme="dark"] .modal-body label {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .modal-header .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Team detail information boxes */
+html[data-theme="dark"] .team-detail-grid,
+html[data-theme="dark"] .team-detail-item {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .team-detail-item span {
+    color: #aeb5c7 !important;
+}
+
+html[data-theme="dark"] .team-detail-item strong {
+    color: #ffffff !important;
+}
+
+/* Team members section */
+html[data-theme="dark"] .team-members-section {
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .team-members-heading h6,
+html[data-theme="dark"] .team-member-info strong {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] .team-members-heading p,
+html[data-theme="dark"] .team-member-info span {
+    color: #aeb5c7 !important;
+}
+
+html[data-theme="dark"] .team-member-row {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .team-member-row:hover {
+    background: #383452 !important;
+}
+
+html[data-theme="dark"] .team-member-role {
+    background: #383452 !important;
+    color: #c7c0ff !important;
+}
+
+html[data-theme="dark"] .btn-remove-team-member {
+    background: #482d36 !important;
+    color: #ffaaaa !important;
+    border-color: #70404a !important;
+}
+
+html[data-theme="dark"] .btn-remove-team-member:hover {
+    background: #dc3545 !important;
+    color: #ffffff !important;
+}
+
+/* Modal forms */
+html[data-theme="dark"] .modal-content input,
+html[data-theme="dark"] .modal-content select,
+html[data-theme="dark"] .modal-content textarea {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] .modal-content input::placeholder,
+html[data-theme="dark"] .modal-content textarea::placeholder {
+    color: #aeb5c7 !important;
+}
+
+html[data-theme="dark"] .modal-content .btn-light {
+    background: #383e50 !important;
+    color: #edf0f7 !important;
+    border-color: #50566a !important;
+}
+
+/* Team loading and empty messages */
+html[data-theme="dark"] .team-loading,
+html[data-theme="dark"] .team-empty {
+    color: #c0c6d5 !important;
+}
+
+
+
+/* =========================================
+   MY TASKS - TASK DETAILS DARK MODE
+========================================= */
+
+html[data-theme="dark"] #taskDetailsModal .modal-content,
+html[data-theme="dark"] #taskDetailsModal .modal-header,
+html[data-theme="dark"] #taskDetailsModal .modal-body,
+html[data-theme="dark"] #taskDetailsModal .modal-footer {
+    background: #222635 !important;
+    color: #edf0f7 !important;
+    border-color: #454b60 !important;
+}
+
+html[data-theme="dark"] #taskDetailsModal .modal-title,
+html[data-theme="dark"] #taskDetailsModal .modal-body h6,
+html[data-theme="dark"] #taskDetailsModal .modal-body p {
+    color: #edf0f7 !important;
+}
+
+html[data-theme="dark"] #taskDetailsModal .task-detail-item {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border: 1px solid #454b60 !important;
+}
+
+html[data-theme="dark"] #taskDetailsModal .task-detail-item label {
+    color: #aeb5c7 !important;
+}
+
+html[data-theme="dark"] #taskDetailsModal .task-detail-item p {
+    color: #ffffff !important;
+}
+
+html[data-theme="dark"] #taskDetailsModal .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+
+/* MY TASKS - DESCRIPTION AND STATUS VISIBILITY */
+html[data-theme="dark"] #taskDetailsModal .task-detail-description {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border: 1px solid #454b60 !important;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+html[data-theme="dark"] #taskDetailsModal .task-detail-description label {
+    color: #aeb5c7 !important;
+}
+
+html[data-theme="dark"] #taskDetailsModal .task-detail-description p {
+    color: #ffffff !important;
+}
+
+html[data-theme="dark"] #taskDetailsModal .task-detail-item:nth-child(3) p {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+html[data-theme="dark"] #taskDetailsModal #taskStatusSelect {
+    background-color: #292e3e !important;
+    color: #ffffff !important;
+    border-color: #454b60 !important;
+}
+
+
+
+/* =========================================
+   MY TASKS - VIEW DETAILS FINAL FIX
+========================================= */
+
+html[data-theme="dark"] #taskDetailsModal .task-detail-grid .task-detail-item,
+html[data-theme="dark"] #taskDetailsModal .task-detail-description,
+html[data-theme="dark"] #taskDetailsModal .task-status-update {
+    background: #292e3e !important;
+    color: #edf0f7 !important;
+    border: 1px solid #454b60 !important;
+}
+
+/* Detail labels */
+html[data-theme="dark"] #taskDetailsModal .task-detail-item label,
+html[data-theme="dark"] #taskDetailsModal .task-detail-description label,
+html[data-theme="dark"] #taskDetailsModal .task-status-update label {
+    color: #c0c6d5 !important;
+}
+
+/* Detail values */
+html[data-theme="dark"] #taskDetailsModal .task-detail-item p,
+html[data-theme="dark"] #taskDetailsModal .task-detail-description p {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* Status dropdown */
+html[data-theme="dark"] #taskDetailsModal .task-status-update select,
+html[data-theme="dark"] #taskDetailsModal #taskStatusSelect {
+    background: #222635 !important;
+    color: #ffffff !important;
+    border: 1px solid #555d73 !important;
+}
+
+/* Dropdown options */
+html[data-theme="dark"] #taskDetailsModal select option {
+    background: #222635 !important;
+    color: #ffffff !important;
+}
+
+/* Status update button */
+html[data-theme="dark"] #taskDetailsModal .task-status-update button {
+    color: #ffffff !important;
+}
+
+/* PROFILE EMAIL AND PHONE ICON VISIBILITY */
+
+html[data-theme="dark"] .profile-info-row i.bi-envelope,
+html[data-theme="dark"] .profile-info-row i.bi-telephone {
+    display: inline-block !important;
+    color: #a99fff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    font-size: 17px !important;
+    min-width: 20px;
+}
+
+/* Center Email and Phone Icons Inside Their Boxes */
+
+.profile-info-row {
+    display: flex !important;
+    align-items: center !important;
+}
+
+.profile-info-row i.bi-envelope,
+.profile-info-row i.bi-telephone {
+    width: 36px !important;
+    height: 36px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 9px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+}
